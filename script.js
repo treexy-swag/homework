@@ -7,7 +7,6 @@ const containsChar = (str, letter) => {
     }
     return false;
 }
-console.log(containsChar('hello', 'e'));
 
 
 //Задание 2
